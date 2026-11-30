@@ -22,6 +22,17 @@
             </a>
             <div class="lh-col lh-right lh-email"><a href="mailto:john.power@kellogg.northwestern.edu">john.power@kellogg.northwestern.edu</a></div>
         </header>
+
+        <section class="feature" id="ai">
+            <div class="art reveal">
+                <img src="/images/web/ai-morning.webp" alt="Drawing of a morning newspaper, a cup of black coffee and a gold wristwatch" width="1400" height="1103">
+            </div>
+            <div class="copy reveal">
+                <img class="stamp" src="/images/web/stamp-how-i-use-ai.webp" alt="How I use AI" width="1200" height="222">
+                <p>Every morning, a pipeline I built reads the agentic commerce news and publishes a brief before I sit down.</p>
+                <a class="go" href="/intel/">Read today's brief &rarr;</a>
+            </div>
+        </section>
     </div>
 
     <footer>
@@ -41,5 +52,15 @@
         </div>
         <div class="band" aria-hidden="true"></div>
     </footer>
+    <script>
+        (function () {
+            var els = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+            }, { threshold: 0.2 });
+            els.forEach(function (e) { io.observe(e); });
+        })();
+    </script>
 </body>
 </html>
