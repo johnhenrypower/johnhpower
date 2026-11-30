@@ -43,6 +43,7 @@ a:hover { border-bottom-color: var(--red); }
 .lh-col a { color: var(--navy); }
 .lh-col a:hover { border-bottom-color: var(--navy); }
 .lh-left { text-align: left; }
+.lh-col.lh-email { text-transform: none; letter-spacing: .04em; font-size: .82rem; font-weight: 400; padding-top: 0; }
 .lh-right { text-align: right; }
 /* header */
 .top { display: flex; justify-content: space-between; align-items: baseline; padding: 1.6rem 0 0; }
