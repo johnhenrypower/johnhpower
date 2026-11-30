@@ -7,261 +7,113 @@
     <meta name="description" content="John Power. Kellogg MBA focused on partnerships and business development in payments and fintech. Six years building authentication and identity products at Visa.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #fafafa;
-            --text: #111;
-            --text-secondary: #666;
-            --accent: #0d9488;
-            --border: #e5e5e5;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            font-size: 16px;
-        }
-
-        body {
-            font-family: 'Space Grotesk', -apple-system, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.5;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 clamp(1.5rem, 5vw, 4rem);
-        }
-
-        .page {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        /* Header */
-        header {
-            padding: 2rem 0;
-        }
-
-        .logo {
-            font-size: 0.875rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        /* Hero */
-        .hero {
-            padding: 8vh 0 12vh;
-            flex: 1;
-        }
-
-        .hero-name {
-            font-family: 'Instrument Serif', Georgia, serif;
-            font-size: clamp(4rem, 15vw, 12rem);
-            font-weight: 400;
-            line-height: 0.9;
-            letter-spacing: -0.03em;
-            margin-bottom: 2.5rem;
-        }
-
-        .hero-name span {
-            display: block;
-        }
-
-        .hero-name .first {
-            font-style: italic;
-        }
-
-        .hero-intro {
-            max-width: 840px;
-            font-size: clamp(1.125rem, 2.5vw, 1.375rem);
-            line-height: 1.6;
-        }
-
-        .hero-intro p + p {
-            margin-top: 1.5rem;
-        }
-
-        .hero-intro a {
-            color: var(--accent);
-            text-decoration: none;
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.2s ease;
-        }
-
-        .hero-intro a:hover {
-            border-bottom-color: var(--accent);
-        }
-
-        /* Links */
-        .links {
-            margin-top: 3.5rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem 3rem;
-        }
-
-        .link {
-            display: inline-flex;
-            align-items: baseline;
-            gap: 0.625rem;
-            font-size: 1rem;
-            font-weight: 500;
-            color: var(--text);
-            text-decoration: none;
-            padding-bottom: 0.25rem;
-            border-bottom: 1px solid var(--border);
-            transition: color 0.2s ease, border-color 0.2s ease;
-        }
-
-        .link .arrow {
-            transition: transform 0.2s ease;
-        }
-
-        .link:hover {
-            color: var(--accent);
-            border-bottom-color: var(--accent);
-        }
-
-        .link:hover .arrow {
-            transform: translateX(4px);
-        }
-
-        /* Footer */
-        footer {
-            padding: 3rem 0;
-            border-top: 1px solid var(--border);
-        }
-
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-            font-size: 0.875rem;
-            color: var(--text-secondary);
-        }
-
-        .footer-content a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .footer-content a:hover {
-            color: var(--text);
-        }
-
-        @media (max-width: 768px) {
-            .hero {
-                padding: 4vh 0 8vh;
-            }
-        }
-
-        /* Subtle animation on load */
-        @keyframes fadeUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .hero-name,
-        .hero-intro,
-        .links {
-            animation: fadeUp 0.8s ease forwards;
-        }
-
-        .hero-intro {
-            animation-delay: 0.1s;
-            opacity: 0;
-        }
-
-        .links {
-            animation-delay: 0.25s;
-            opacity: 0;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-    <div class="container page">
-        <header>
-            <div class="logo">John Power</div>
+    <div class="band" aria-hidden="true"></div>
+
+    <div class="wrap">
+        <header class="top">
+            <a class="mark" href="/">John Power</a>
+            <nav>
+                <a href="#work">Work</a>
+                <a href="https://johnhenrypower.substack.com" target="_blank" rel="noopener">Writing</a>
+                <a href="/personal/">Off the clock</a>
+            </nav>
         </header>
 
         <section class="hero">
-            <h1 class="hero-name">
-                <span class="first">John</span>
-                <span>Power</span>
-            </h1>
-
-            <div class="hero-intro">
-                <p>
+            <div>
+                <p class="label">About</p>
+                <h1>John Power</h1>
+                <p class="lede">
                     Hi, I'm John. I'm a
                     <a href="https://www.kellogg.northwestern.edu/" target="_blank" rel="noopener">Kellogg</a>
                     MBA focused on partnerships and business development in payments and
                     fintech, after six years building authentication and identity products
                     at Visa.
                 </p>
-                <p>
-                    This past summer I ran partnerships at an early-stage agentic commerce
-                    startup, working with payment networks and token providers on how our
-                    products would integrate and go to market together.
-                </p>
-                <p>
-                    I'm excited about creating partnerships between fintech and
-                    agentic AI companies. I spend a lot of time reading about agentic
-                    commerce, agent identity, compute markets, and everything in between.
-                </p>
-                <p>
-                    If you're interested in similar things or just want to chat, drop me
-                    a note!
-                </p>
+                <details class="more">
+                    <summary><span class="closed">Read more</span><span class="open">Read less</span></summary>
+                    <p>
+                        This past summer I ran partnerships at an early-stage agentic commerce
+                        startup, working with payment networks and token providers on how our
+                        products would integrate and go to market together.
+                    </p>
+                    <p>
+                        I'm excited about creating partnerships between fintech and
+                        agentic AI companies. I spend a lot of time reading about agentic
+                        commerce, agent identity, compute markets, and everything in between.
+                    </p>
+                    <p>
+                        If you're interested in similar things or just want to chat, drop me
+                        a note!
+                    </p>
+                </details>
+                <div class="cta">
+                    <a class="btn" href="mailto:john.power@kellogg.northwestern.edu">Email me</a>
+                    <a class="plain" href="https://www.linkedin.com/in/johnhenrypower/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="plain" href="https://johnhenrypower.substack.com" target="_blank" rel="noopener">Substack</a>
+                </div>
             </div>
 
-            <div class="links">
-                <a class="link" href="https://johnhenrypower.substack.com" target="_blank" rel="noopener">
-                    Substack <span class="arrow">→</span>
+            <a class="portrait" href="/personal/" aria-label="Off the clock: what John gets up to outside of work">
+                <div class="arch">
+                    <img src="/images/web/headshot-cutout.webp" alt="John Power" width="720" height="686">
+                </div>
+                <span class="cap">Off the clock &rarr;</span>
+            </a>
+        </section>
+
+        <section class="section" id="work">
+            <p class="label">Work</p>
+            <div class="cards">
+                <a class="card" href="/map/">
+                    <h2>Fintech and AI partnerships</h2>
+                    <p>The Partnership Map. Who owns, partners on, or is missing each layer of an agent-made purchase. Rebuilt daily.</p>
+                    <span class="go">Open the map &rarr;</span>
                 </a>
-                <a class="link" href="https://www.linkedin.com/in/johnhenrypower/" target="_blank" rel="noopener">
-                    LinkedIn <span class="arrow">→</span>
+                <div class="card soon">
+                    <h2>How I use AI</h2>
+                    <p>How I work with AI every day.</p>
+                    <span class="go">Coming soon</span>
+                </div>
+                <a class="card" href="/intel/">
+                    <h2>Market Intel</h2>
+                    <p>Agentic commerce news, summarized every morning.</p>
+                    <span class="go">Read today's &rarr;</span>
                 </a>
-                <a class="link" href="/intel/">
-                    Market Intel <span class="arrow">→</span>
-                </a>
-                <a class="link" href="/map/">
-                    Partnership Map <span class="arrow">→</span>
-                </a>
-                <a class="link" href="mailto:john.power@kellogg.northwestern.edu">
-                    Email me <span class="arrow">→</span>
+                <a class="card" href="https://johnhenrypower.substack.com" target="_blank" rel="noopener">
+                    <h2>Writing</h2>
+                    <p>My Substack on agentic commerce.</p>
+                    <span class="go">Read on Substack &rarr;</span>
                 </a>
             </div>
         </section>
-
-        <footer>
-            <div class="footer-content">
-                <div>© 2026 John Power</div>
-                <div><a href="mailto:john.power@kellogg.northwestern.edu">Email</a></div>
-            </div>
-        </footer>
     </div>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot">
+                <div class="small">
+                    <div>
+                        <a href="https://johnhenrypower.substack.com" target="_blank" rel="noopener">Substack</a>
+                        <a href="https://www.linkedin.com/in/johnhenrypower/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="mailto:john.power@kellogg.northwestern.edu">Email</a>
+                    </div>
+                    <div>&copy; 2026 John Power</div>
+                </div>
+                <a class="keepsakes" href="/personal/" aria-label="Off the clock: what John gets up to outside of work">
+                    <span class="coaster"><i></i><b>Off duty</b><span>Books &middot; Skiing &middot; Music</span></span>
+                    <span class="matchbox">
+                        <span class="face"><small>J. H. Power</small><b>Off the clock</b><small>Strike here</small></span>
+                        <span class="strike"></span>
+                    </span>
+                </a>
+            </div>
+        </div>
+        <div class="band" aria-hidden="true"></div>
+    </footer>
 </body>
 </html>
