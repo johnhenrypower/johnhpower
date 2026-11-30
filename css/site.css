@@ -210,3 +210,5 @@ footer { margin-top: auto; }
 .brief[hidden] { display: none; }
 
 .feature .stat { margin-top: 1.4rem; font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+
+#about .art img { max-width: 440px; }
