@@ -51,7 +51,7 @@ a:hover { border-bottom-color: var(--red); }
 .top nav a { color: var(--navy); }
 .top nav a:hover { border-bottom-color: var(--navy); }
 /* hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(220px, .8fr); gap: 5vw; align-items: center; padding: 8vh 0 8vh; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 5vw; align-items: center; padding: 8vh 0 8vh; }
 h1 { font-family: 'Cormorant Garamond', 'EB Garamond', Georgia, serif; font-weight: 500; font-size: clamp(3.6rem, 10vw, 7.5rem); line-height: .95; letter-spacing: -.01em; margin: .6rem 0 2rem; }
 .lede { font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.5; max-width: 34em; }
 .lede a, .more a { color: var(--red); }
@@ -178,3 +178,5 @@ footer { margin-top: auto; }
   .wall > * { grid-column: auto !important; transform: none !important; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.letterhead + .block { border-top: 0; }
