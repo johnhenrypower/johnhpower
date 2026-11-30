@@ -7,261 +7,164 @@
     <meta name="description" content="John Power. Kellogg MBA focused on partnerships and business development in payments and fintech. Six years building authentication and identity products at Visa.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #fafafa;
-            --text: #111;
-            --text-secondary: #666;
-            --accent: #0d9488;
-            --border: #e5e5e5;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            font-size: 16px;
-        }
-
-        body {
-            font-family: 'Space Grotesk', -apple-system, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.5;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 clamp(1.5rem, 5vw, 4rem);
-        }
-
-        .page {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        /* Header */
-        header {
-            padding: 2rem 0;
-        }
-
-        .logo {
-            font-size: 0.875rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        /* Hero */
-        .hero {
-            padding: 8vh 0 12vh;
-            flex: 1;
-        }
-
-        .hero-name {
-            font-family: 'Instrument Serif', Georgia, serif;
-            font-size: clamp(4rem, 15vw, 12rem);
-            font-weight: 400;
-            line-height: 0.9;
-            letter-spacing: -0.03em;
-            margin-bottom: 2.5rem;
-        }
-
-        .hero-name span {
-            display: block;
-        }
-
-        .hero-name .first {
-            font-style: italic;
-        }
-
-        .hero-intro {
-            max-width: 840px;
-            font-size: clamp(1.125rem, 2.5vw, 1.375rem);
-            line-height: 1.6;
-        }
-
-        .hero-intro p + p {
-            margin-top: 1.5rem;
-        }
-
-        .hero-intro a {
-            color: var(--accent);
-            text-decoration: none;
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.2s ease;
-        }
-
-        .hero-intro a:hover {
-            border-bottom-color: var(--accent);
-        }
-
-        /* Links */
-        .links {
-            margin-top: 3.5rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem 3rem;
-        }
-
-        .link {
-            display: inline-flex;
-            align-items: baseline;
-            gap: 0.625rem;
-            font-size: 1rem;
-            font-weight: 500;
-            color: var(--text);
-            text-decoration: none;
-            padding-bottom: 0.25rem;
-            border-bottom: 1px solid var(--border);
-            transition: color 0.2s ease, border-color 0.2s ease;
-        }
-
-        .link .arrow {
-            transition: transform 0.2s ease;
-        }
-
-        .link:hover {
-            color: var(--accent);
-            border-bottom-color: var(--accent);
-        }
-
-        .link:hover .arrow {
-            transform: translateX(4px);
-        }
-
-        /* Footer */
-        footer {
-            padding: 3rem 0;
-            border-top: 1px solid var(--border);
-        }
-
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-            font-size: 0.875rem;
-            color: var(--text-secondary);
-        }
-
-        .footer-content a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .footer-content a:hover {
-            color: var(--text);
-        }
-
-        @media (max-width: 768px) {
-            .hero {
-                padding: 4vh 0 8vh;
-            }
-        }
-
-        /* Subtle animation on load */
-        @keyframes fadeUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .hero-name,
-        .hero-intro,
-        .links {
-            animation: fadeUp 0.8s ease forwards;
-        }
-
-        .hero-intro {
-            animation-delay: 0.1s;
-            opacity: 0;
-        }
-
-        .links {
-            animation-delay: 0.25s;
-            opacity: 0;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-    <div class="container page">
-        <header>
-            <div class="logo">John Power</div>
+    <div class="band" aria-hidden="true"></div>
+
+    <div class="wrap">
+        <header class="letterhead">
+            <div class="lh-col lh-left">Chicago, Illinois</div>
+            <a class="lh-mark" href="/" aria-label="John H. Power, home">
+                <img src="/images/web/crest.png" alt="Power family crest" width="516" height="398">
+                <span class="lh-name">John H. Power</span>
+            </a>
+            <div class="lh-col lh-right lh-email"><a href="mailto:john.power@kellogg.northwestern.edu">john.power@kellogg.northwestern.edu</a></div>
         </header>
 
-        <section class="hero">
-            <h1 class="hero-name">
-                <span class="first">John</span>
-                <span>Power</span>
-            </h1>
-
-            <div class="hero-intro">
-                <p>
-                    Hi, I'm John. I'm a
-                    <a href="https://www.kellogg.northwestern.edu/" target="_blank" rel="noopener">Kellogg</a>
-                    MBA focused on partnerships and business development in payments and
-                    fintech, after six years building authentication and identity products
-                    at Visa.
-                </p>
-                <p>
-                    This past summer I ran partnerships at an early-stage agentic commerce
-                    startup, working with payment networks and token providers on how our
-                    products would integrate and go to market together.
-                </p>
-                <p>
-                    I'm excited about creating partnerships between fintech and
-                    agentic AI companies. I spend a lot of time reading about agentic
-                    commerce, agent identity, compute markets, and everything in between.
-                </p>
-                <p>
-                    If you're interested in similar things or just want to chat, drop me
-                    a note!
-                </p>
+        <section class="feature" id="ai">
+            <div class="art reveal">
+                <p class="label">How I use AI</p>
+                <img src="/images/web/ai-morning.webp" alt="Drawing of a morning newspaper, a cup of black coffee and a gold wristwatch" width="1400" height="1103">
             </div>
-
-            <div class="links">
-                <a class="link" href="https://johnhenrypower.substack.com" target="_blank" rel="noopener">
-                    Substack <span class="arrow">→</span>
-                </a>
-                <a class="link" href="https://www.linkedin.com/in/johnhenrypower/" target="_blank" rel="noopener">
-                    LinkedIn <span class="arrow">→</span>
-                </a>
-                <a class="link" href="/intel/">
-                    Market Intel <span class="arrow">→</span>
-                </a>
-                <a class="link" href="/map/">
-                    Partnership Map <span class="arrow">→</span>
-                </a>
-                <a class="link" href="mailto:john.power@kellogg.northwestern.edu">
-                    Email me <span class="arrow">→</span>
-                </a>
+            <div class="copy reveal">
+                <p>Every morning, a pipeline I built reads the agentic commerce news and publishes a brief before I sit down.</p>
+                <div class="brief" hidden>
+                    <div class="when">This morning&rsquo;s brief</div>
+                    <div class="typed"><span class="txt"></span><span class="caret"></span></div>
+                </div>
+                <a class="go" href="/intel/">Read more &rarr;</a>
             </div>
         </section>
-
-        <footer>
-            <div class="footer-content">
-                <div>© 2026 John Power</div>
-                <div><a href="mailto:john.power@kellogg.northwestern.edu">Email</a></div>
+        <section class="feature flip" id="partnerships">
+            <div class="art reveal">
+                <p class="label">Fintech partnerships</p>
+                <img src="/images/web/partnerships.webp" alt="Drawing of payment and technology objects: laptops, a phone, a card terminal, a payment card, a bank, a cloud and a server" width="1361" height="1400">
             </div>
-        </footer>
+            <div class="copy reveal">
+                <p>I map who owns, who partners on, and who is missing each layer of a purchase an AI agent makes, across the 21 companies that matter most.</p>
+                <p class="stat" hidden></p>
+                <a class="go" href="/map/">Open the Partnership Map &rarr;</a>
+            </div>
+        </section>
+        <section class="feature" id="about">
+            <div class="art reveal">
+                <p class="label">About me</p>
+                <img src="/images/web/portrait.webp" alt="Drawing of John Power in a navy blazer and light blue shirt" width="963" height="1200">
+            </div>
+            <div class="copy reveal">
+                <p>I'm a Kellogg MBA focused on partnerships and business development in payments and fintech, after six years building authentication and identity products at Visa.</p>
+                <a class="go" href="/personal/">More about me &rarr;</a>
+            </div>
+        </section>
+        <section class="feature words" id="word-of-mouth">
+            <div class="reveal">
+                <p class="label">Word of mouth</p>
+                <div class="blurbs">
+                <figure class="blurb">
+                    <blockquote>&ldquo;He is a natural in business development: technically savvy enough to hold his own in product conversations and commercially sharp in negotiations.&rdquo;</blockquote>
+                    <figcaption>Founder and CEO, fintech startup</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;A rare ability to take a complex, ambiguous problem and turn it into something clear and usable.&rdquo;</blockquote>
+                    <figcaption>Managing Partner, fintech venture fund</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;His superpower is synthesizing information and connecting the dots back to a main focus.&rdquo;</blockquote>
+                    <figcaption>Kellogg classmate, after a career coaching session</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;I&rsquo;m not worried about this. John&rsquo;s got it.&rdquo;</blockquote>
+                    <figcaption>VP of Product to a Senior Director, Visa</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;You&rsquo;re the only person I don&rsquo;t have to worry about following up on.&rdquo;</blockquote>
+                    <figcaption>Senior Director of Product, direct manager</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;I don&rsquo;t know what it is, but I just love talking to you, John.&rdquo;</blockquote>
+                    <figcaption>Senior technical staff, Visa</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;John, you have a magnetic personality and a great smile. I always see you with a great group of people at the Hub.&rdquo;</blockquote>
+                    <figcaption>Kellogg classmate</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;John was incredibly approachable, forthcoming, and helpful.&rdquo;</blockquote>
+                    <figcaption>Kellogg classmate, after a career coaching session</figcaption>
+                </figure>
+                <figure class="blurb">
+                    <blockquote>&ldquo;I feel very zen when I&rsquo;m around you.&rdquo;</blockquote>
+                    <figcaption>Kellogg classmate</figcaption>
+                </figure>
+                </div>
+            </div>
+        </section>
     </div>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot">
+                <div class="small">
+                    <div>&copy; 2026 John Power</div>
+                </div>
+                <a class="keepsakes" href="/personal/" aria-label="What John gets up to outside of work">
+                    <span class="coaster"><i></i><b>Off duty</b><span>Books &middot; Skiing</span></span>
+                    <span class="matchbox">
+                        <span class="face"><small>J. H. Power</small><b>Off the clock</b><small>Strike here</small></span>
+                        <span class="strike"></span>
+                    </span>
+                </a>
+            </div>
+        </div>
+        <div class="band" aria-hidden="true"></div>
+    </footer>
+    <script>
+        (function () {
+            var els = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) { en.target.classList.toggle('in', en.isIntersecting); });
+            }, { threshold: 0.25 });
+            els.forEach(function (e) { io.observe(e); });
+        })();
+
+        (function () {
+            var box = document.querySelector('.brief');
+            if (!box) return;
+            var out = box.querySelector('.txt'), when = box.querySelector('.when');
+            var text = '', started = false;
+            function type() {
+                if (started || !text) return; started = true;
+                var i = 0;
+                (function step() { i += 2; out.textContent = text.slice(0, i); if (i < text.length) setTimeout(step, 22); })();
+            }
+            fetch('/intel/').then(function (r) { return r.text(); }).then(function (html) {
+                var d = new DOMParser().parseFromString(html, 'text/html');
+                var b = d.querySelector('.brief'), dt = d.querySelector('.date');
+                if (!b) return;
+                var t = b.textContent.replace(/\s+/g, ' ').trim();
+                if (t.length > 260) { t = t.slice(0, 260).replace(/\s+\S*$/, '') + '…'; }
+                text = t;
+                if (dt) { when.textContent = 'Brief for ' + dt.textContent.trim(); }
+                box.hidden = false;
+                var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { type(); io.disconnect(); } }, { threshold: 0.4 });
+                io.observe(box);
+            }).catch(function () {});
+        })();
+
+        (function () {
+            var el = document.querySelector('#partnerships .stat');
+            if (!el) return;
+            fetch('/map/').then(function (r) { return r.text(); }).then(function (html) {
+                var t = new DOMParser().parseFromString(html, 'text/html').body.textContent.replace(/\s+/g, ' ');
+                var m = t.match(/Updated ([A-Z][a-z]+ \d{1,2}, \d{4}) · ([\d,]+) claims/);
+                if (!m) return;
+                el.textContent = m[2] + ' source-checked claims · Updated ' + m[1];
+                el.hidden = false;
+            }).catch(function () {});
+        })();
+    </script>
 </body>
 </html>
