@@ -198,3 +198,11 @@ footer { margin-top: auto; }
   .feature.flip .art { order: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+
+.feature .art .label { margin-bottom: 1.4rem; }
+.brief { margin-top: 1.8rem; padding-left: 1.1rem; border-left: 2px solid var(--rule); min-height: 7.5em; }
+.brief .when { font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.brief .typed { margin-top: .5rem; font-size: 1.05rem; line-height: 1.55; color: var(--navy); font-style: italic; }
+.brief .caret { display: inline-block; width: 1px; height: 1.05em; background: var(--navy); margin-left: 2px; vertical-align: -2px; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.brief[hidden] { display: none; }

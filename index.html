@@ -25,12 +25,16 @@
 
         <section class="feature" id="ai">
             <div class="art reveal">
+                <p class="label">How I use AI</p>
                 <img src="/images/web/ai-morning.webp" alt="Drawing of a morning newspaper, a cup of black coffee and a gold wristwatch" width="1400" height="1103">
             </div>
             <div class="copy reveal">
-                <img class="stamp" src="/images/web/stamp-how-i-use-ai.webp" alt="How I use AI" width="1200" height="222">
                 <p>Every morning, a pipeline I built reads the agentic commerce news and publishes a brief before I sit down.</p>
-                <a class="go" href="/intel/">Read today's brief &rarr;</a>
+                <div class="brief" hidden>
+                    <div class="when">This morning&rsquo;s brief</div>
+                    <div class="typed"><span class="txt"></span><span class="caret"></span></div>
+                </div>
+                <a class="go" href="/intel/">Read more &rarr;</a>
             </div>
         </section>
     </div>
@@ -57,9 +61,33 @@
             var els = document.querySelectorAll('.reveal');
             if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
             var io = new IntersectionObserver(function (entries) {
-                entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-            }, { threshold: 0.2 });
+                entries.forEach(function (en) { en.target.classList.toggle('in', en.isIntersecting); });
+            }, { threshold: 0.25 });
             els.forEach(function (e) { io.observe(e); });
+        })();
+
+        (function () {
+            var box = document.querySelector('.brief');
+            if (!box) return;
+            var out = box.querySelector('.txt'), when = box.querySelector('.when');
+            var text = '', started = false;
+            function type() {
+                if (started || !text) return; started = true;
+                var i = 0;
+                (function step() { i += 2; out.textContent = text.slice(0, i); if (i < text.length) setTimeout(step, 22); })();
+            }
+            fetch('/intel/').then(function (r) { return r.text(); }).then(function (html) {
+                var d = new DOMParser().parseFromString(html, 'text/html');
+                var b = d.querySelector('.brief'), dt = d.querySelector('.date');
+                if (!b) return;
+                var t = b.textContent.replace(/\s+/g, ' ').trim();
+                if (t.length > 260) { t = t.slice(0, 260).replace(/\s+\S*$/, '') + '…'; }
+                text = t;
+                if (dt) { when.textContent = 'Brief for ' + dt.textContent.trim(); }
+                box.hidden = false;
+                var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { type(); io.disconnect(); } }, { threshold: 0.4 });
+                io.observe(box);
+            }).catch(function () {});
         })();
     </script>
 </body>
